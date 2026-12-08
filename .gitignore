@@ -13,3 +13,6 @@ _pull*.html
 .git-rewrite/
 .fuse_hidden*
 *.orig
+
+# Claude scratch output
+Claude outputs/
